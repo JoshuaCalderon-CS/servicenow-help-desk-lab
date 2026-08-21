@@ -84,6 +84,52 @@ Built the **Remote Help Desk Operations Dashboard** with visualizations for:
 
 Used assignment-group and SLA-definition filters to isolate lab data from the default ServiceNow demonstration records.
 
-## Evidence/Screenshots
+## Project Evidence/Screenshots
 
+### Final Operations Dashboard
 
+![Final ServiceNow operations dashboard showing eight resolved incidents and three completed SLAs](screenshots/01-final-operations-dashboard.png)
+
+*Final dashboard confirming eight resolved incidents across four support categories and three completed custom SLA records.*
+
+### Active Ticket Queue and SLA Monitoring
+
+![Dashboard showing resolved, in-progress, and on-hold incidents](screenshots/02-active-queue-dashboard.png)
+
+*Dashboard during active operations, demonstrating ticket-state tracking and paused SLA monitoring.*
+
+### Tier 1 to Tier 2 VPN Escalation
+
+![ServiceNow VPN incident activity showing Tier 1 to Tier 2 escalation](screenshots/03-vpn-tier-escalation.png)
+
+*Tier 1 troubleshooting was documented before escalation to Tier 2, allowing the next technician to continue without repeating completed steps.*
+
+### Custom SLA Paused
+
+![Custom eight-hour P3 resolution SLA in paused state](screenshots/04-custom-sla-paused.png)
+
+*The custom P3 resolution SLA paused correctly when the incident was placed On Hold.*
+
+### Custom SLA Completed
+
+![Custom eight-hour P3 resolution SLA completed](screenshots/05-custom-sla-completed.png)
+
+*The SLA resumed and completed successfully after the incident was returned to active work and resolved.*
+
+### New-Employee Onboarding Workflow
+
+![Completed ServiceNow onboarding request workflow](screenshots/06-onboarding-workflow.png)
+
+*The onboarding request completed manager approval, department approval, order fulfillment, deployment, and final completion.*
+
+### Catalog Task Fulfillment
+
+![Completed onboarding catalog tasks assigned to Tier 1](screenshots/07-onboarding-catalog-tasks.png)
+
+*Equipment fulfillment and deployment tasks were assigned to Tier 1 and completed by the simulated technician.*
+
+### Tiered Support Organization
+
+![ServiceNow Tier 1 Tier 2 and Tier 3 support groups](screenshots/08-tiered-support-groups.png)
+
+*Tier 1, Tier 2, and Tier 3 assignment groups were configured to support structured ticket ownership and escalation.*
