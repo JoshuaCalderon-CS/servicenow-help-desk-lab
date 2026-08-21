@@ -1,7 +1,7 @@
 # ServiceNow Help Desk Lab
 
 ## Project Summary
--- Built an end-to-end remote help desk simulation in a ServiceNow Personal Developer Instance to practice Tier 1-3 support workflows. The instance consisted of ticket intake, prioritization, escalation, customer communication, SLA tracking, knowledge management, mobile-device support, employee onboarding/offboarding, service-catalog fulfillment, and operational reporting (This is a self-made lab simulation using fake users and scenarios, it is not real work experience).
+Built an end-to-end remote help desk simulation in a ServiceNow Personal Developer Instance to practice Tier 1-3 support workflows. The instance consisted of ticket intake, prioritization, escalation, customer communication, SLA tracking, knowledge management, mobile-device support, employee onboarding/offboarding, service-catalog fulfillment, and operational reporting (This is a self-made lab simulation using fake users and scenarios, it is not real work experience).
 
 ## Technologies and Concepts
 * ServiceNow IT Service Management
@@ -23,7 +23,7 @@
 * Assigned  group membership and ServiceNow itil role
 * Tested ticket visibility and ownership by impersonating different technicians.
 
-## Incident-management Workflow
+## Incident Management Workflow
 Created and resolved eight simulated incidents spanning common help desk scenarios:
  
   1. Password-reset and account-access failure
@@ -59,10 +59,10 @@ Created the **Remote Help Desk Knowledge Base** and published five troubleshooti
 * Secure employee offboarding and access revocation
 * Microsoft Word crash troubleshooting
 
-Each article include symptoms, troubleshooting steps, validation, safety considerations, and escalation criteria.
+Each article includes symptoms, troubleshooting steps, validation, safety considerations, and escalation criteria.
 
-## Service Catalogue and Onboarding
-Build a **New Employee On-Boarding** catalog item with variables for employee name, start date, department, hiring manager, work location, and required equipment/applications/access.
+## Service Cataloge and Onboarding
+Built a **New Employee On-Boarding** catalog item with variables for employee name, start date, department, hiring manager, work location, and required equipment/applications/access.
 
 Submitted and fulfilled a simulated request through:
 
@@ -133,3 +133,9 @@ Used assignment-group and SLA-definition filters to isolate lab data from the de
 ![ServiceNow Tier 1 Tier 2 and Tier 3 support groups](screenshots/08-tiered-support-groups.png)
 
 *Tier 1, Tier 2, and Tier 3 assignment groups were configured to support structured ticket ownership and escalation.*
+
+### Knowledge Base Articles
+
+![Published Remote Help Desk knowledge articles](screenshots/09-knowledge-base-articles.png)
+
+*Published five troubleshooting articles covering account access, VPN authentication, mobile-device activation, employee offboarding, and Microsoft Word issues.*
